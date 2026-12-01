@@ -9299,19 +9299,6 @@
         "eski_id": 419
       },
       {
-        "id": 420,
-        "soru": "Listen to the track ('She'll Be Comin' 'Round the Mountain'): which tradition, origin, or artist is it associated with?",
-        "ses": "sarki_en_22.mp3",
-        "a": "Baroque fugue",
-        "b": "Traditional American folk song",
-        "c": "Gregorian chant",
-        "d": "Viennese waltz",
-        "dogru": "B",
-        "dil_ozel": "en",
-        "dinlemeli": true,
-        "eski_id": 420
-      },
-      {
         "id": 421,
         "soru": "Listen to the track ('Billy Boy'): which tradition, origin, or artist is it associated with?",
         "ses": "sarki_en_23.mp3",
@@ -9401,19 +9388,6 @@
         "dil_ozel": "en",
         "dinlemeli": true,
         "eski_id": 427
-      },
-      {
-        "id": 428,
-        "soru": "Listen to the track ('Goodnight, Ladies'): which tradition, origin, or artist is it associated with?",
-        "ses": "sarki_en_30.mp3",
-        "a": "Argentine tango",
-        "b": "Brazilian samba",
-        "c": "Traditional American song",
-        "d": "Flamenco",
-        "dogru": "C",
-        "dil_ozel": "en",
-        "dinlemeli": true,
-        "eski_id": 428
       }
     ],
     "es": [
@@ -13766,45 +13740,6 @@
         "eski_id": 403
       },
       {
-        "id": 404,
-        "soru": "Escucha el audio ('De Colores'): ¿a qué tradición, origen o autor se asocia?",
-        "ses": "sarki_es_06.mp3",
-        "a": "Marcha alemana",
-        "b": "Jazz bebop",
-        "c": "Canción popular hispana tradicional",
-        "d": "Ópera barroca",
-        "dogru": "C",
-        "dil_ozel": "es",
-        "dinlemeli": true,
-        "eski_id": 404
-      },
-      {
-        "id": 405,
-        "soru": "Escucha el audio ('Los Peces en el Río'): ¿a qué tradición, origen o autor se asocia?",
-        "ses": "sarki_es_07.mp3",
-        "a": "Bluegrass",
-        "b": "Villancico tradicional hispano",
-        "c": "Fado lisboeta",
-        "d": "Tango porteño",
-        "dogru": "B",
-        "dil_ozel": "es",
-        "dinlemeli": true,
-        "eski_id": 405
-      },
-      {
-        "id": 406,
-        "soru": "Escucha el audio ('Al Pasar la Barca'): ¿a qué tradición, origen o autor se asocia?",
-        "ses": "sarki_es_08.mp3",
-        "a": "Marcha rusa",
-        "b": "Jig irlandés",
-        "c": "Vals austriaco",
-        "d": "Melodía popular infantil hispana",
-        "dogru": "D",
-        "dil_ozel": "es",
-        "dinlemeli": true,
-        "eski_id": 406
-      },
-      {
         "id": 407,
         "soru": "Escucha el audio ('Gracias a la Vida'): ¿a qué tradición, origen o autor se asocia?",
         "ses": "sarki_es_09.mp3",
@@ -13946,19 +13881,6 @@
         "dil_ozel": "es",
         "dinlemeli": true,
         "eski_id": 417
-      },
-      {
-        "id": 418,
-        "soru": "Escucha el audio ('La Bikina'): ¿a qué tradición, origen o autor se asocia?",
-        "ses": "sarki_es_20.mp3",
-        "a": "Frédéric Chopin",
-        "b": "Johann Strauss",
-        "c": "Rubén Fuentes",
-        "d": "Johannes Brahms",
-        "dogru": "C",
-        "dil_ozel": "es",
-        "dinlemeli": true,
-        "eski_id": 418
       },
       {
         "id": 419,
@@ -18376,32 +18298,6 @@
         "eski_id": 550
       },
       {
-        "id": 399,
-        "soru": "Höre den Ausschnitt ('Alle meine Entchen'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_01.mp3",
-        "a": "Italienische Oper",
-        "b": "Deutsches Kinder- und Volkslied",
-        "c": "Argentinischer Tango",
-        "d": "Spanischer Flamenco",
-        "dogru": "B",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 399
-      },
-      {
-        "id": 400,
-        "soru": "Höre den Ausschnitt ('Hänschen klein'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_02.mp3",
-        "a": "Polka",
-        "b": "Schottisches Seemannslied",
-        "c": "Brasilianischer Samba",
-        "d": "Deutsches Volkslied",
-        "dogru": "D",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 400
-      },
-      {
         "id": 401,
         "soru": "Höre den Ausschnitt ('Ännchen von Tharau'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
         "ses": "sarki_de_03.mp3",
@@ -18493,19 +18389,6 @@
         "eski_id": 407
       },
       {
-        "id": 408,
-        "soru": "Höre den Ausschnitt ('Fuchs, du hast die Ganz gestohlen'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_10.mp3",
-        "a": "Deutsches Kinderlied",
-        "b": "Spanisches Bolero",
-        "c": "Brasilianischer Samba",
-        "d": "Tango",
-        "dogru": "A",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 408
-      },
-      {
         "id": 409,
         "soru": "Höre den Ausschnitt ('Horch, was kommt von draußen rein'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
         "ses": "sarki_de_11.mp3",
@@ -18517,19 +18400,6 @@
         "dil_ozel": "de",
         "dinlemeli": true,
         "eski_id": 409
-      },
-      {
-        "id": 410,
-        "soru": "Höre den Ausschnitt ('Bunt sind schon die Wälder'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_12.mp3",
-        "a": "Amerikanisches Ragtime",
-        "b": "Deutsches Herbst- und Volkslied",
-        "c": "Tango",
-        "d": "Spanischer Flamenco",
-        "dogru": "B",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 410
       },
       {
         "id": 411,
@@ -18623,19 +18493,6 @@
         "eski_id": 417
       },
       {
-        "id": 418,
-        "soru": "Höre den Ausschnitt ('Es klappert die Mühle'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_20.mp3",
-        "a": "Flamenco",
-        "b": "Argentinischer Tango",
-        "c": "Brasilianischer Samba",
-        "d": "Deutsches Volkslied",
-        "dogru": "D",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 418
-      },
-      {
         "id": 419,
         "soru": "Höre den Ausschnitt ('Winter ade'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
         "ses": "sarki_de_21.mp3",
@@ -18647,58 +18504,6 @@
         "dil_ozel": "de",
         "dinlemeli": true,
         "eski_id": 419
-      },
-      {
-        "id": 420,
-        "soru": "Höre den Ausschnitt ('Im Märzen der Bauer'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_22.mp3",
-        "a": "Deutsches Volkslied",
-        "b": "Argentinischer Tango",
-        "c": "Brasilianischer Samba",
-        "d": "Flamenco",
-        "dogru": "A",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 420
-      },
-      {
-        "id": 421,
-        "soru": "Höre den Ausschnitt ('Summ, summ, summ'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_23.mp3",
-        "a": "Argentinischer Tango",
-        "b": "Brasilianischer Samba",
-        "c": "Flamenco",
-        "d": "Deutsches Kinderlied",
-        "dogru": "D",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 421
-      },
-      {
-        "id": 422,
-        "soru": "Höre den Ausschnitt ('Backe, backe Kuchen'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_24.mp3",
-        "a": "Flamenco",
-        "b": "Argentinischer Tango",
-        "c": "Brasilianischer Samba",
-        "d": "Deutsches Kinderlied",
-        "dogru": "D",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 422
-      },
-      {
-        "id": 423,
-        "soru": "Höre den Ausschnitt ('Kuckuck, kuckuck'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_25.mp3",
-        "a": "Argentinischer Tango",
-        "b": "Deutsches Volkslied",
-        "c": "Flamenco",
-        "d": "Brasilianischer Samba",
-        "dogru": "B",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 423
       },
       {
         "id": 424,
@@ -18738,32 +18543,6 @@
         "dil_ozel": "de",
         "dinlemeli": true,
         "eski_id": 426
-      },
-      {
-        "id": 427,
-        "soru": "Höre den Ausschnitt ('Guter Mond, du gehst so stille'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_29.mp3",
-        "a": "Argentinischer Tango",
-        "b": "Brasilianischer Samba",
-        "c": "Sächsisches Volkslied",
-        "d": "Flamenco",
-        "dogru": "C",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 427
-      },
-      {
-        "id": 428,
-        "soru": "Höre den Ausschnitt ('Es tönen die Lieder'): Welcher Tradition, Herkunft oder Urheberschaft entspricht er?",
-        "ses": "sarki_de_30.mp3",
-        "a": "Argentinischer Tango",
-        "b": "Brasilianischer Samba",
-        "c": "Flamenco",
-        "d": "Deutsches Frühlingslied",
-        "dogru": "D",
-        "dil_ozel": "de",
-        "dinlemeli": true,
-        "eski_id": 428
       }
     ],
     "fr": [
@@ -23051,110 +22830,6 @@
         "eski_id": 550
       },
       {
-        "id": 399,
-        "soru": "Écoutez l'extrait ('Frère Jacques') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_01.mp3",
-        "a": "Samba brésilienne",
-        "b": "Tango argentin",
-        "c": "Polka",
-        "d": "Chanson traditionnelle française",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 399
-      },
-      {
-        "id": 400,
-        "soru": "Écoutez l'extrait ('Au clair de la lune') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_02.mp3",
-        "a": "Chanson populaire française traditionnelle",
-        "b": "Samba brésilienne",
-        "c": "Polka",
-        "d": "Tango argentin",
-        "dogru": "A",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 400
-      },
-      {
-        "id": 401,
-        "soru": "Écoutez l'extrait ('Alouette, gentille alouette') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_03.mp3",
-        "a": "Polka",
-        "b": "Samba brésilienne",
-        "c": "Tango argentin",
-        "d": "Chanson traditionnelle francophone",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 401
-      },
-      {
-        "id": 402,
-        "soru": "Écoutez l'extrait ('Sur le pont d'Avignon') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_04.mp3",
-        "a": "Tango argentin",
-        "b": "Samba brésilienne",
-        "c": "Blues",
-        "d": "Chanson traditionnelle française",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 402
-      },
-      {
-        "id": 403,
-        "soru": "Écoutez l'extrait ('À la claire fontaine') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_05.mp3",
-        "a": "Tango argentin",
-        "b": "Polka",
-        "c": "Chanson traditionnelle francophone",
-        "d": "Flamenco",
-        "dogru": "C",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 403
-      },
-      {
-        "id": 404,
-        "soru": "Écoutez l'extrait ('Savez-vous planter les choux ?') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_06.mp3",
-        "a": "Samba brésilienne",
-        "b": "Chanson traditionnelle française",
-        "c": "Tango argentin",
-        "d": "Polka",
-        "dogru": "B",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 404
-      },
-      {
-        "id": 405,
-        "soru": "Écoutez l'extrait ('Ah ! vous dirai-je, maman') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_07.mp3",
-        "a": "Mélodie populaire traditionnelle",
-        "b": "Flamenco",
-        "c": "Tango argentin",
-        "d": "Samba brésilienne",
-        "dogru": "A",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 405
-      },
-      {
-        "id": 406,
-        "soru": "Écoutez l'extrait ('Gentil Coquelicot') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_08.mp3",
-        "a": "Blues",
-        "b": "Tango argentin",
-        "c": "Chanson traditionnelle française",
-        "d": "Samba brésilienne",
-        "dogru": "C",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 406
-      },
-      {
         "id": 407,
         "soru": "Écoutez l'extrait ('Le Temps des cerises') : à quelle tradition, origine ou auteur est-il associé ?",
         "ses": "sarki_fr_09.mp3",
@@ -23179,32 +22854,6 @@
         "dil_ozel": "fr",
         "dinlemeli": true,
         "eski_id": 408
-      },
-      {
-        "id": 409,
-        "soru": "Écoutez l'extrait ('Aux marches du palais') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_11.mp3",
-        "a": "Bluegrass",
-        "b": "Tango argentin",
-        "c": "Chanson traditionnelle française",
-        "d": "Samba brésilienne",
-        "dogru": "C",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 409
-      },
-      {
-        "id": 410,
-        "soru": "Écoutez l'extrait ('Meunier, tu dors') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_12.mp3",
-        "a": "Samba",
-        "b": "Chanson traditionnelle française",
-        "c": "Tango argentin",
-        "d": "Flamenco",
-        "dogru": "B",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 410
       },
       {
         "id": 411,
@@ -23233,71 +22882,6 @@
         "eski_id": 412
       },
       {
-        "id": 413,
-        "soru": "Écoutez l'extrait ('Une souris verte') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_15.mp3",
-        "a": "Tango argentin",
-        "b": "Polka",
-        "c": "Samba brésilienne",
-        "d": "Comptine traditionnelle française",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 413
-      },
-      {
-        "id": 414,
-        "soru": "Écoutez l'extrait ('Maman, les p'tits bateaux') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_16.mp3",
-        "a": "Tango argentin",
-        "b": "Chanson populaire française",
-        "c": "Samba brésilienne",
-        "d": "Polka",
-        "dogru": "B",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 414
-      },
-      {
-        "id": 415,
-        "soru": "Écoutez l'extrait ('Il était un petit navire') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_17.mp3",
-        "a": "Samba brésilienne",
-        "b": "Polka",
-        "c": "Chanson traditionnelle française",
-        "d": "Tango argentin",
-        "dogru": "C",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 415
-      },
-      {
-        "id": 416,
-        "soru": "Écoutez l'extrait ('Les Filles de La Rochelle') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_18.mp3",
-        "a": "Samba brésilienne",
-        "b": "Tango argentin",
-        "c": "Blues",
-        "d": "Chanson traditionnelle française",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 416
-      },
-      {
-        "id": 417,
-        "soru": "Écoutez l'extrait ('Compère Guilleri') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_19.mp3",
-        "a": "Polka",
-        "b": "Tango argentin",
-        "c": "Samba brésilienne",
-        "d": "Chanson traditionnelle française",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 417
-      },
-      {
         "id": 418,
         "soru": "Écoutez l'extrait ('La Vie en rose') : à quelle tradition, origine ou auteur est-il associé ?",
         "ses": "sarki_fr_20.mp3",
@@ -23322,32 +22906,6 @@
         "dil_ozel": "fr",
         "dinlemeli": true,
         "eski_id": 419
-      },
-      {
-        "id": 420,
-        "soru": "Écoutez l'extrait ('Fais dodo, Colas mon p'tit frère') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_22.mp3",
-        "a": "Polka",
-        "b": "Tango argentin",
-        "c": "Samba brésilienne",
-        "d": "Berceuse traditionnelle française",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 420
-      },
-      {
-        "id": 421,
-        "soru": "Écoutez l'extrait ('Malbrough s'en va-t-en guerre') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_23.mp3",
-        "a": "Tango argentin",
-        "b": "Chanson traditionnelle française",
-        "c": "Polka",
-        "d": "Samba brésilienne",
-        "dogru": "B",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 421
       },
       {
         "id": 422,
@@ -23387,58 +22945,6 @@
         "dil_ozel": "fr",
         "dinlemeli": true,
         "eski_id": 424
-      },
-      {
-        "id": 425,
-        "soru": "Écoutez l'extrait ('Le Petit Renard') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_27.mp3",
-        "a": "Polka",
-        "b": "Samba brésilienne",
-        "c": "Chanson traditionnelle française",
-        "d": "Tango argentin",
-        "dogru": "C",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 425
-      },
-      {
-        "id": 426,
-        "soru": "Écoutez l'extrait ('Ah ! mon beau château') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_28.mp3",
-        "a": "Chanson traditionnelle française",
-        "b": "Samba brésilienne",
-        "c": "Polka",
-        "d": "Tango argentin",
-        "dogru": "A",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 426
-      },
-      {
-        "id": 427,
-        "soru": "Écoutez l'extrait ('La Mère Michel') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_29.mp3",
-        "a": "Tango argentin",
-        "b": "Samba brésilienne",
-        "c": "Chanson populaire française",
-        "d": "Polka",
-        "dogru": "C",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 427
-      },
-      {
-        "id": 428,
-        "soru": "Écoutez l'extrait ('Nous n'irons plus au bois') : à quelle tradition, origine ou auteur est-il associé ?",
-        "ses": "sarki_fr_30.mp3",
-        "a": "Samba brésilienne",
-        "b": "Tango argentin",
-        "c": "Polka",
-        "d": "Comptine traditionnelle française",
-        "dogru": "D",
-        "dil_ozel": "fr",
-        "dinlemeli": true,
-        "eski_id": 428
       }
     ],
     "ru": [
@@ -27882,19 +27388,6 @@
         "eski_id": 410
       },
       {
-        "id": 411,
-        "soru": "Послушайте фрагмент («Очи чёрные»): к какой традиции, происхождению или авторству он относится?",
-        "ses": "sarki_ru_13.mp3",
-        "a": "Русско-цыганская традиция",
-        "b": "Немецкий хорал",
-        "c": "Ирландская джига",
-        "d": "Бразильская самба",
-        "dogru": "A",
-        "dil_ozel": "ru",
-        "dinlemeli": true,
-        "eski_id": 411
-      },
-      {
         "id": 412,
         "soru": "Послушайте фрагмент («Сулико»): к какой традиции, происхождению или авторству он относится?",
         "ses": "sarki_ru_14.mp3",
@@ -28036,19 +27529,6 @@
         "dil_ozel": "ru",
         "dinlemeli": true,
         "eski_id": 422
-      },
-      {
-        "id": 423,
-        "soru": "Послушайте фрагмент («На сопках Маньчжурии»): к какой традиции, происхождению или авторству он относится?",
-        "ses": "sarki_ru_25.mp3",
-        "a": "Антонио Вивальди",
-        "b": "Илья Шатров",
-        "c": "Фредерик Шопен",
-        "d": "Клод Дебюсси",
-        "dogru": "B",
-        "dil_ozel": "ru",
-        "dinlemeli": true,
-        "eski_id": 423
       },
       {
         "id": 424,
@@ -32453,19 +31933,6 @@
         "eski_id": 402
       },
       {
-        "id": 403,
-        "soru": "听一听这段音频（《小星星》）：它最贴近哪一种传统、出处或创作者信息？",
-        "ses": "sarki_zh_05.mp3",
-        "a": "俄罗斯进行曲",
-        "b": "传统儿歌 / 摇篮曲",
-        "c": "阿根廷探戈",
-        "d": "巴西桑巴",
-        "dogru": "B",
-        "dil_ozel": "zh",
-        "dinlemeli": true,
-        "eski_id": 403
-      },
-      {
         "id": 404,
         "soru": "听一听这段音频（《渔舟唱晚》）：它最贴近哪一种传统、出处或创作者信息？",
         "ses": "sarki_zh_06.mp3",
@@ -32609,19 +32076,6 @@
         "eski_id": 414
       },
       {
-        "id": 415,
-        "soru": "听一听这段音频（《南泥湾》）：它最贴近哪一种传统、出处或创作者信息？",
-        "ses": "sarki_zh_17.mp3",
-        "a": "巴赫",
-        "b": "贝多芬",
-        "c": "莫扎特",
-        "d": "马可曲 / 贺敬之词",
-        "dogru": "D",
-        "dil_ozel": "zh",
-        "dinlemeli": true,
-        "eski_id": 415
-      },
-      {
         "id": 416,
         "soru": "听一听这段音频（《在水一方》）：它最贴近哪一种传统、出处或创作者信息？",
         "ses": "sarki_zh_18.mp3",
@@ -32700,19 +32154,6 @@
         "eski_id": 421
       },
       {
-        "id": 422,
-        "soru": "听一听这段音频（《达坂城的姑娘》）：它最贴近哪一种传统、出处或创作者信息？",
-        "ses": "sarki_zh_24.mp3",
-        "a": "维瓦尔第",
-        "b": "肖邦",
-        "c": "巴赫",
-        "d": "王洛宾整理改编",
-        "dogru": "D",
-        "dil_ozel": "zh",
-        "dinlemeli": true,
-        "eski_id": 422
-      },
-      {
         "id": 423,
         "soru": "听一听这段音频（《兰花草》）：它最贴近哪一种传统、出处或创作者信息？",
         "ses": "sarki_zh_25.mp3",
@@ -32776,19 +32217,6 @@
         "dil_ozel": "zh",
         "dinlemeli": true,
         "eski_id": 427
-      },
-      {
-        "id": 428,
-        "soru": "听一听这段音频（《阿里山的姑娘》）：它最贴近哪一种传统、出处或创作者信息？",
-        "ses": "sarki_zh_30.mp3",
-        "a": "莫扎特",
-        "b": "巴赫",
-        "c": "邓禹平词 / 陈歌辛曲",
-        "d": "贝多芬",
-        "dogru": "C",
-        "dil_ozel": "zh",
-        "dinlemeli": true,
-        "eski_id": 428
       }
     ],
     "pt": [
